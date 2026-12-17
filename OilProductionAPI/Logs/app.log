@@ -1,0 +1,24 @@
+2026-12-15 01:51:46 [Information] Microsoft.Hosting.Lifetime: Now listening on: https://localhost:7168
+2026-12-15 01:51:46 [Information] Microsoft.Hosting.Lifetime: Application started. Press Ctrl+C to shut down.
+2026-12-15 01:51:46 [Information] Microsoft.Hosting.Lifetime: Hosting environment: Development
+2026-12-15 01:51:46 [Information] Microsoft.Hosting.Lifetime: Content root path: D:\7 семестр\Прога\OilProductionAPI\OilProductionAPI
+2026-12-15 02:43:28 [Information] Microsoft.Hosting.Lifetime: Now listening on: https://localhost:7168
+2026-12-15 02:43:28 [Information] Microsoft.Hosting.Lifetime: Application started. Press Ctrl+C to shut down.
+2026-12-15 02:43:29 [Information] Microsoft.Hosting.Lifetime: Hosting environment: Development
+2026-12-15 02:43:29 [Information] Microsoft.Hosting.Lifetime: Content root path: C:\Users\skyrimskiy17\Desktop\OilProductionAPI\OilProductionAPI
+2026-12-15 02:44:47 [Warning] OilProductionAPI.Controllers.AuthController: Неудачная попытка входа
+2026-12-15 02:45:17 [Warning] OilProductionAPI.Controllers.AuthController: Неудачная попытка входа
+2026-12-15 02:45:52 [Warning] OilProductionAPI.Controllers.AuthController: Неудачная попытка входа
+2026-12-15 02:47:28 [Warning] OilProductionAPI.Controllers.AuthController: Неудачная попытка входа
+2026-12-15 02:47:35 [Information] OilProductionAPI.Controllers.AuthController: Пользователь admin вошёл в систему
+2026-12-15 02:48:39 [Information] OilProductionAPI.Controllers.AuthController: Пользователь user вошёл в систему
+2026-12-17 14:11:48 [Information] Microsoft.Hosting.Lifetime: Now listening on: https://localhost:7168
+2026-12-17 14:11:48 [Information] Microsoft.Hosting.Lifetime: Application started. Press Ctrl+C to shut down.
+2026-12-17 14:11:48 [Information] Microsoft.Hosting.Lifetime: Hosting environment: Development
+2026-12-17 14:11:48 [Information] Microsoft.Hosting.Lifetime: Content root path: C:\Users\skyrimskiy17\Desktop\OilProductionAPI\OilProductionAPI
+2026-12-17 14:17:56 [Warning] OilProductionAPI.Controllers.AuthController: Неудачная попытка входа
+2026-12-17 14:18:38 [Warning] OilProductionAPI.Controllers.AuthController: Неудачная попытка входа
+2026-12-17 14:18:55 [Warning] OilProductionAPI.Controllers.AuthController: Неудачная попытка входа
+2026-12-17 14:19:04 [Information] OilProductionAPI.Controllers.AuthController: Пользователь admin вошёл в систему
+2026-12-17 14:20:19 [Information] OilProductionAPI.Controllers.OilFieldsController: Добавлено месторождение 1
+2026-12-17 14:54:45 [Information] Microsoft.Hosting.Lifetime: Application is shutting down...
